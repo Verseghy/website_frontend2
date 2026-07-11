@@ -1,6 +1,5 @@
 import { gql, request } from '@solid-primitives/graphql'
 import { query, type RoutePreloadFunc } from '@solidjs/router'
-import { addWeeks, getISOWeek, getISOWeekYear } from 'date-fns'
 import { GRAPHQL_BACKEND_URL } from '~/constants'
 import type { Day } from '~/models/canteen'
 
@@ -26,8 +25,8 @@ const QUERY = gql`
 export type CanteenData = [Day[], Day[]]
 
 export const queryCanteenPage = query(async (): Promise<CanteenData> => {
-  const now = new Date()
-  const nextWeek = addWeeks(now, 1)
+  const now = Temporal.Now.plainDateISO()
+  const nextWeek = now.add({ weeks: 1 })
 
   type Result = {
     week1: Day<string>[]
@@ -36,10 +35,10 @@ export const queryCanteenPage = query(async (): Promise<CanteenData> => {
 
   const response = await request<Result>(GRAPHQL_BACKEND_URL, QUERY, {
     variables: {
-      year1: getISOWeekYear(now),
-      week1: getISOWeek(now),
-      year2: getISOWeekYear(nextWeek),
-      week2: getISOWeek(nextWeek),
+      year1: now.yearOfWeek,
+      week1: now.weekOfYear,
+      year2: nextWeek.yearOfWeek,
+      week2: nextWeek.weekOfYear,
     },
   })
 
