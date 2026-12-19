@@ -12,6 +12,7 @@ import {
 import kretalogo from '~/assets/icons/kreta.png'
 import styles from './Header.module.scss'
 import Logo from './Logo'
+import SocialLinks from './SocialLinks'
 
 const DropdownContext = createContext<Setter<string[]>>()
 
@@ -124,6 +125,7 @@ const Header: VoidComponent = () => {
           </ul>
           <Search class={styles.bottom} />
         </div>
+        <SocialLinks class={styles.social} />
         <button type="button" class={styles.menuOpen} onClick={() => setDrawerOpen(true)}>
           <FaSolidBars size="2rem" />
         </button>

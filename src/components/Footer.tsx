@@ -1,5 +1,5 @@
 import { A } from '@solidjs/router'
-import { FaBrandsFacebookF, FaBrandsGithub } from 'solid-icons/fa'
+import { FaBrandsGithub } from 'solid-icons/fa'
 import type { VoidComponent } from 'solid-js'
 import eugy from '~/assets/icons/eugy.png'
 import kk from '~/assets/icons/kk-logo.webp'
@@ -7,6 +7,7 @@ import kreta from '~/assets/icons/kreta.png'
 import { VERSION } from '~/constants'
 import styles from './Footer.module.scss'
 import Logo from './Logo'
+import SocialLinks from './SocialLinks'
 
 const Footer: VoidComponent = () => {
   return (
@@ -56,9 +57,7 @@ const Footer: VoidComponent = () => {
             <a href="mailto:contact@zoltanszepesi.com">contact@zoltanszepesi.com</a>
           </span>
           <div class={styles.right}>
-            <A href="https://www.facebook.com/verseghyferencgimnazium" target="_blank">
-              <FaBrandsFacebookF class={styles.icon} />
-            </A>
+            <SocialLinks appearance="plain" />
             <A href="https://github.com/Verseghy/website_frontend2" target="_blank">
               <FaBrandsGithub class={styles.icon} />
             </A>

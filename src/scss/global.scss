@@ -63,6 +63,17 @@ body {
   --header-search-background: var(--color-gray100);
   --header-submenu-hover-background: var(--color-gray200);
 
+  --social-icon-color: var(--color-background);
+  --social-facebook-background: #1877f2;
+  --social-instagram-background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+
   --drawer-background: var(--color-background);
   --drawer-width: 26rem;
   --drawer-shadow: 0 3px 5px 0 rgba(0, 1, 1, 0.1);

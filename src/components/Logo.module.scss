@@ -6,6 +6,11 @@
   color: var(--logo-color);
   text-decoration: none;
 
+  // Leaves room for the social links next to the header logo on the narrowest phones.
+  @media screen and (max-width: 359px) {
+    gap: 1rem;
+  }
+
   &:focus {
     outline: none;
   }

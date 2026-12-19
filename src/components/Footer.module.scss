@@ -112,6 +112,9 @@ footer {
   }
 
   .right {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
     font-size: 2rem;
     margin-bottom: 2rem;
 
