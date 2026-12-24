@@ -1,5 +1,5 @@
 import { A } from '@solidjs/router'
-import { FaBrandsFacebookF, FaBrandsGithub } from 'solid-icons/fa'
+import { FaBrandsFacebookF, FaBrandsGithub, FaBrandsInstagram } from 'solid-icons/fa'
 import type { VoidComponent } from 'solid-js'
 import eugy from '~/assets/icons/eugy.png'
 import kk from '~/assets/icons/kk-logo.webp'
@@ -46,6 +46,29 @@ const Footer: VoidComponent = () => {
             <A href="https://eugyintezes.e-kreta.hu/" target="_blank" rel="noopener noreferrer">
               <img alt="" src={eugy} />
             </A>
+            <h4 class={styles.socialTitle}>Kövess minket</h4>
+            <A
+              href="https://www.facebook.com/verseghyferencgimnazium"
+              class={styles.socialLink}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class={`${styles.socialIcon} ${styles.facebook}`}>
+                <FaBrandsFacebookF />
+              </span>
+              Facebook
+            </A>
+            <A
+              href="https://www.instagram.com/verseghy_ferenc_gimnazium"
+              class={styles.socialLink}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class={`${styles.socialIcon} ${styles.instagram}`}>
+                <FaBrandsInstagram />
+              </span>
+              Instagram
+            </A>
           </section>
         </div>
       </div>
@@ -56,9 +79,6 @@ const Footer: VoidComponent = () => {
             <a href="mailto:contact@zoltanszepesi.com">contact@zoltanszepesi.com</a>
           </span>
           <div class={styles.right}>
-            <A href="https://www.facebook.com/verseghyferencgimnazium" target="_blank">
-              <FaBrandsFacebookF class={styles.icon} />
-            </A>
             <A href="https://github.com/Verseghy/website_frontend2" target="_blank">
               <FaBrandsGithub class={styles.icon} />
             </A>
