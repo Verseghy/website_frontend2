@@ -81,6 +81,38 @@ footer {
       height: 2rem;
       vertical-align: middle;
     }
+
+    // Shares the last column with KRÉTA, which has only two rows and leaves room below it.
+    .social-title {
+      margin-top: 2.4rem;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      width: max-content;
+    }
+
+    .social-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.8rem;
+      height: 2.8rem;
+      border-radius: 50%;
+      color: var(--social-icon-color);
+      font-size: 1.5rem;
+      line-height: 1;
+
+      &.facebook {
+        background: var(--social-facebook-background);
+      }
+
+      &.instagram {
+        background: var(--social-instagram-background);
+      }
+    }
   }
 }
 
@@ -112,9 +144,6 @@ footer {
   }
 
   .right {
-    display: flex;
-    align-items: center;
-    gap: 1.2rem;
     font-size: 2rem;
     margin-bottom: 2rem;
 

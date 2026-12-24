@@ -34,7 +34,6 @@
     display: flex;
     box-shadow: none;
     width: min-content;
-    margin-left: auto;
     position: static;
     transform: translate3d(0, 0, 0);
     transition: transform 0ms;
@@ -67,19 +66,12 @@
     }
   }
 
-  // Between the lg and xl breakpoints the full menu, the search box and the social links share less than
-  // 1200px, so the spacing is tighter there to keep everything inside the header.
   .main-menu {
     gap: 0.6rem;
     align-items: center;
 
     @include lg {
       display: flex;
-      gap: 0;
-    }
-
-    @include xl {
-      gap: 0.6rem;
     }
   }
 
@@ -110,15 +102,11 @@
     }
 
     @include lg {
-      width: 11rem;
+      width: 17.5rem;
 
       &.top {
         display: none;
       }
-    }
-
-    @include xl {
-      width: 17.5rem;
     }
 
     label {
@@ -167,11 +155,6 @@
         line-height: 4rem;
         height: 4rem;
         margin: 0;
-        padding-inline: 1rem;
-      }
-
-      @include xl {
-        padding-inline: 1.5rem;
       }
 
       &.active,
@@ -276,35 +259,12 @@
   }
 }
 
-// On narrow screens the drawer is out of the flow, so the links sit beside the menu button and stay visible without
-// opening the drawer; on wide screens they follow the search box at the end of the navigation.
-.social {
-  margin-left: auto;
-  margin-right: 0.4rem;
-
-  // The narrowest phones have no free space left for the auto margin, so keep the links off the logo explicitly.
-  @media screen and (max-width: 359px) {
-    padding-left: 0.6rem;
-    margin-right: 0;
-  }
-
-  @include lg {
-    margin-left: 0.6rem;
-    margin-right: 0;
-  }
-}
-
 .menu-open {
   display: block;
   width: 4.8rem;
   height: 4.8rem;
   cursor: pointer;
   background: none;
-
-  // Leaves room for the social links on the narrowest phones.
-  @media screen and (max-width: 359px) {
-    width: 4rem;
-  }
 
   &:focus-visible {
     outline: 0.2rem solid #000;
